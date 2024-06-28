@@ -12,7 +12,7 @@ And, you can edit properties in `<your-blog-name>.blog.json`.
 ## Add post
 
 ```shell
-blogman new --project <your-blog-name>.blog.json --name <post-name>
+sika new --project <your-blog-name>.blog.json --name <post-name>
 ```
 
 Then, `post/<post-name>.md` file would be created.
