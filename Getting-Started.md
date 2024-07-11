@@ -1,28 +1,17 @@
-# Getting Started
+## Create project
+
+```
+$ mkdir <project-name>
+$ cd <project-name>
+$ sika new
+```
+
+`sika new` makes `sika.json` and directories in current directory.
 
 ## Create project
 
-```shell
-sika init --name <your-blog-name>
+```
+$ sika build
 ```
 
-Then, `<your-blog-name>.blog.json` file would be created.
-And, you can edit properties in `<your-blog-name>.blog.json`.
-
-## Add post
-
-```shell
-sika new --project <your-blog-name>.blog.json --name <post-name>
-```
-
-Then, `post/<post-name>.md` file would be created.
-And, you can edit properties in `post/<post-name>.md`.
-
-## Build site
-
-```shell
-sika build --project <your-blog-name>.blog.json
-```
-
-Then, `site` folder would be created.
-To host site, you can host `site` folder.
+`sika build` build project into `site`(can be varied by project setting in `sika.json`) folder.
