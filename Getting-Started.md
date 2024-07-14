@@ -1,3 +1,9 @@
+## Installation
+
+```
+$ dotnet tool install -g sika
+```
+
 ## Create project
 
 ```
@@ -8,7 +14,7 @@ $ sika new
 
 `sika new` makes `sika.json` and directories in current directory.
 
-## Create project
+## Build project
 
 ```
 $ sika build
