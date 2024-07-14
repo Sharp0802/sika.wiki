@@ -1,17 +1,12 @@
-# SIKA
+## Usage
 
-<br/>
-
->
-> **S**IKA **I**s **K**nowledge **A**rchiver!
->
-
-<br/>
-
-SIKA is a cross-platform static blog webpage generator, written in C#.
-
-## SYNOPSIS
-
-```shell
-sika [COMMAND] [OPTION]...
 ```
+sika <subcommand>
+```
+
+| Subcommand | Description                 |
+|-----------:|:----------------------------|
+| `build`    | Build project               |
+| `help`     | Display help message        |
+| `new`      | Create new project          |
+| `version`  | Display version information |
